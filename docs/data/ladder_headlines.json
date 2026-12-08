@@ -846,6 +846,33 @@
      "down": 10
     }
    }
+  },
+  {
+   "date": "2026-12-08",
+   "read_at": "2026-12-08T13:11:41.892010+00:00",
+   "cats": {
+    "crypto": {
+     "ok": true,
+     "n": 90,
+     "up": 7,
+     "down": 20
+    },
+    "stock": {
+     "ok": false
+    },
+    "metal": {
+     "ok": true,
+     "n": 97,
+     "up": 20,
+     "down": 15
+    },
+    "energy": {
+     "ok": true,
+     "n": 98,
+     "up": 14,
+     "down": 16
+    }
+   }
   }
  ],
  "weeks": [
@@ -1212,7 +1239,12 @@
     "XLE",
     "USO"
    ],
-   "graded": false
+   "graded": true,
+   "base_date": "2026-11-30",
+   "end_date": "2026-12-07",
+   "excess_pct": -0.27,
+   "signed_pct": -0.27,
+   "hit": false
   },
   {
    "week": "2026-W50",
@@ -8313,35 +8345,320 @@
   "f5b96cb2bc6070ef": "2026-12-07",
   "fecd0cb836ad8d6c": "2026-12-07",
   "72ea2bc4bfe21141": "2026-12-07",
-  "52e76f04e6881b43": "2026-12-07"
+  "52e76f04e6881b43": "2026-12-07",
+  "7f2acb2cb40cff2c": "2026-12-08",
+  "ef3eb834906acc1b": "2026-12-08",
+  "52939fd4d7f0d2dc": "2026-12-08",
+  "569b5bab7291ff27": "2026-12-08",
+  "14acafcdbe8239db": "2026-12-08",
+  "dcaf1e7d20bae8f8": "2026-12-08",
+  "85fb1bafc1200d62": "2026-12-08",
+  "cf24bf143e850bc8": "2026-12-08",
+  "c57003f4346d050f": "2026-12-08",
+  "0da8b807cf00ffbf": "2026-12-08",
+  "a801916334d6f5f2": "2026-12-08",
+  "0b1c6c172ca251b1": "2026-12-08",
+  "3b0e449d909cc870": "2026-12-08",
+  "9f3da2faea089752": "2026-12-08",
+  "1507e8dcc76705a4": "2026-12-08",
+  "9fbc555bf4e3bf10": "2026-12-08",
+  "5553533b3f7f0e49": "2026-12-08",
+  "57caf290bdcd806c": "2026-12-08",
+  "2e843b36211eae79": "2026-12-08",
+  "8ca8fa65c21b84c6": "2026-12-08",
+  "49c63da397f5a975": "2026-12-08",
+  "cf847d3c7b0ffcaf": "2026-12-08",
+  "a7eaa4e1c54a3b99": "2026-12-08",
+  "d7f61ba1510512b1": "2026-12-08",
+  "c6d39fd57c3a2ff6": "2026-12-08",
+  "060671f1509e14f6": "2026-12-08",
+  "196f29f407421e4f": "2026-12-08",
+  "f3acdf61f166135a": "2026-12-08",
+  "f3d0c6e3608cbcdf": "2026-12-08",
+  "5cfa78885b818a64": "2026-12-08",
+  "5b484c757abf43e3": "2026-12-08",
+  "86de473b70990246": "2026-12-08",
+  "ff1832fc5f706b07": "2026-12-08",
+  "719807a0f10e1d14": "2026-12-08",
+  "085bc3768d9a8249": "2026-12-08",
+  "c0380263316fd926": "2026-12-08",
+  "d56686115af4622d": "2026-12-08",
+  "9c01cf14185b26d2": "2026-12-08",
+  "1f95d5601602030e": "2026-12-08",
+  "086641a5e8feaea5": "2026-12-08",
+  "46d3966f3252db6a": "2026-12-08",
+  "e976d7fa02f03642": "2026-12-08",
+  "e1699526940e1a6c": "2026-12-08",
+  "603f770c473e9c1e": "2026-12-08",
+  "52d3e2c3a25d076d": "2026-12-08",
+  "f810d4ef474a83a5": "2026-12-08",
+  "4bcb23bff1e115c2": "2026-12-08",
+  "77476ed5f72ab46c": "2026-12-08",
+  "4f58369a77202e45": "2026-12-08",
+  "efce179357f74d19": "2026-12-08",
+  "b6138890e2618b42": "2026-12-08",
+  "f08a1fafdc586c42": "2026-12-08",
+  "bdb148ed8d960c26": "2026-12-08",
+  "08fc5368edae0137": "2026-12-08",
+  "870b264643a6bd48": "2026-12-08",
+  "02149e945e80fb8f": "2026-12-08",
+  "230f5beb2d944ed4": "2026-12-08",
+  "49d0e395884c649b": "2026-12-08",
+  "990dc16f03f7fdd7": "2026-12-08",
+  "a6de39b4abdd237c": "2026-12-08",
+  "d09b3e982eeef827": "2026-12-08",
+  "ec80abdd3b1a1db6": "2026-12-08",
+  "3ecb8aa1826d2a03": "2026-12-08",
+  "d970a8644f2d643a": "2026-12-08",
+  "3a66077af9e5a7c8": "2026-12-08",
+  "3b4dd7ee9e0e2893": "2026-12-08",
+  "672993638b310db3": "2026-12-08",
+  "9bed36a2edca0a6e": "2026-12-08",
+  "b3123120e1addc75": "2026-12-08",
+  "55bfaeeb9817be4e": "2026-12-08",
+  "64b02b10a84d4794": "2026-12-08",
+  "bce2693a347ec546": "2026-12-08",
+  "7761b723f3ae8ee7": "2026-12-08",
+  "7187362842ad9554": "2026-12-08",
+  "cc25248c7bd06686": "2026-12-08",
+  "3fdc971d0d0fa4cb": "2026-12-08",
+  "bb18f8920ebefcd5": "2026-12-08",
+  "eaaaade75ab934d6": "2026-12-08",
+  "58fca209c9f96fc1": "2026-12-08",
+  "9f9b68aec435a372": "2026-12-08",
+  "f316235ab2b28ef8": "2026-12-08",
+  "d29b681367848d1e": "2026-12-08",
+  "532fc353ac3b001d": "2026-12-08",
+  "41b4bce38b2da318": "2026-12-08",
+  "f5c30d305eb940ec": "2026-12-08",
+  "28e13f056e6a47a6": "2026-12-08",
+  "7d366e27553f5dfe": "2026-12-08",
+  "5501aa8a93d46cbf": "2026-12-08",
+  "03ba6f33f4b5a928": "2026-12-08",
+  "7440cc987f217046": "2026-12-08",
+  "888a25ee1408af02": "2026-12-08",
+  "73edfedf548bdb89": "2026-12-08",
+  "d688cf63a9232bfb": "2026-12-08",
+  "3a5856b538b04599": "2026-12-08",
+  "8f126499310f9553": "2026-12-08",
+  "b5ff0532a0dc5f4b": "2026-12-08",
+  "b392373eb5c53b10": "2026-12-08",
+  "be6bf312f25ff4d7": "2026-12-08",
+  "1e84e56f318c0fb4": "2026-12-08",
+  "97b5e2809d122e4f": "2026-12-08",
+  "bf9e43903164738e": "2026-12-08",
+  "69b302315a625810": "2026-12-08",
+  "f2c6ca7753b42427": "2026-12-08",
+  "f0851bf7405ec7ed": "2026-12-08",
+  "11f38174bca62969": "2026-12-08",
+  "a5517019b6fc8910": "2026-12-08",
+  "5d988f19606977d4": "2026-12-08",
+  "d7aa4e6a75f2a9cf": "2026-12-08",
+  "dc1f19ed933c8227": "2026-12-08",
+  "f9c52c658b0f0199": "2026-12-08",
+  "1a760e676ab8f111": "2026-12-08",
+  "465b99fb1100ec15": "2026-12-08",
+  "e95f75c16dbf0ff5": "2026-12-08",
+  "73ef2440cfe84f36": "2026-12-08",
+  "542eaa3fba24706d": "2026-12-08",
+  "00c26b3e555ef2f4": "2026-12-08",
+  "3f557f613fb306ca": "2026-12-08",
+  "bc031892a976b309": "2026-12-08",
+  "989198781e6e59a0": "2026-12-08",
+  "db9ac9597c24b5a3": "2026-12-08",
+  "7697a6ee62879396": "2026-12-08",
+  "b6c295c951718292": "2026-12-08",
+  "eea3ace7beb3047a": "2026-12-08",
+  "2c8bc37d3b74406e": "2026-12-08",
+  "96a1d765acdbe0be": "2026-12-08",
+  "46e6057a4ac5a58d": "2026-12-08",
+  "01321c32471c34cb": "2026-12-08",
+  "b6494c1c1575b324": "2026-12-08",
+  "3f0573f1057f1261": "2026-12-08",
+  "90d49414aa30531c": "2026-12-08",
+  "2297567ff4642265": "2026-12-08",
+  "74b5f5b4a70ccb13": "2026-12-08",
+  "31551fd1a08649a9": "2026-12-08",
+  "d5f73a72f551d4f9": "2026-12-08",
+  "541446562bb6cb63": "2026-12-08",
+  "7ed59e0d7367ccf3": "2026-12-08",
+  "6514379a1785409a": "2026-12-08",
+  "31bf0356d93df4bf": "2026-12-08",
+  "4c9e2e203b5cda77": "2026-12-08",
+  "dd81c5e1dc154189": "2026-12-08",
+  "0449eda069c9c303": "2026-12-08",
+  "a16a68221b897c40": "2026-12-08",
+  "a5af93ec5aa14458": "2026-12-08",
+  "ffdce076b53e31af": "2026-12-08",
+  "2682254d000ac169": "2026-12-08",
+  "16d3e70526775804": "2026-12-08",
+  "bd941eb6ed856190": "2026-12-08",
+  "521f787d20de8047": "2026-12-08",
+  "b8b9f08c7446ee5d": "2026-12-08",
+  "a0871085f5f39c17": "2026-12-08",
+  "675131ecdec91c64": "2026-12-08",
+  "dc71e647d852987b": "2026-12-08",
+  "677fd4d18266a616": "2026-12-08",
+  "fbf737f0f91a9cc3": "2026-12-08",
+  "8d61bc5fd21e6df1": "2026-12-08",
+  "16eec1b4e460b26f": "2026-12-08",
+  "f82ce8e3c16c9c54": "2026-12-08",
+  "de520051bf1b09e0": "2026-12-08",
+  "9211a49ec7702909": "2026-12-08",
+  "b6700022edd48eda": "2026-12-08",
+  "870559fb2c185055": "2026-12-08",
+  "81e06a308189e059": "2026-12-08",
+  "5e7cf4cfdbaeb764": "2026-12-08",
+  "823d6709442c2447": "2026-12-08",
+  "36373534badd7d80": "2026-12-08",
+  "8f847d05b213653f": "2026-12-08",
+  "deb798512083a9d2": "2026-12-08",
+  "3d949d1da79d3d30": "2026-12-08",
+  "e9a5aa58f6404b1c": "2026-12-08",
+  "cdeb53f84c037c35": "2026-12-08",
+  "ae7e6c761a445e29": "2026-12-08",
+  "88d53ac1d458f3b7": "2026-12-08",
+  "6b0ef88e03ef0274": "2026-12-08",
+  "5056b36fecb1345c": "2026-12-08",
+  "67555f7662b01610": "2026-12-08",
+  "c30ec4ae03245474": "2026-12-08",
+  "6f18f1428d4318c9": "2026-12-08",
+  "372c5b898a962b61": "2026-12-08",
+  "9ee94e05c1580768": "2026-12-08",
+  "6b80831a7869f7eb": "2026-12-08",
+  "6aa6e51f5261e531": "2026-12-08",
+  "d82c8d2fed358c68": "2026-12-08",
+  "863764ba391bf672": "2026-12-08",
+  "bf0e15c4c37dd549": "2026-12-08",
+  "b17db6c86c99e357": "2026-12-08",
+  "5ca859585766339f": "2026-12-08",
+  "e7ca13630622d536": "2026-12-08",
+  "3e4fb1673a2530ed": "2026-12-08",
+  "39bd66b8ccb8a088": "2026-12-08",
+  "90adf484dbffb1d5": "2026-12-08",
+  "c072d77bd8f49076": "2026-12-08",
+  "ea4f00a15d848286": "2026-12-08",
+  "ec561668c8222bbf": "2026-12-08",
+  "8751271dd5d8f18f": "2026-12-08",
+  "18ae7aae4553bf2c": "2026-12-08",
+  "1ebfbdfae4bea04b": "2026-12-08",
+  "0c36c70706796543": "2026-12-08",
+  "be31337a8d63b947": "2026-12-08",
+  "2efc7bd7ef10f02d": "2026-12-08",
+  "3ff45c0e35970b8e": "2026-12-08",
+  "cd627b4f0ebf544e": "2026-12-08",
+  "253fc6e982f370f3": "2026-12-08",
+  "a75209b6584b527e": "2026-12-08",
+  "d8a3b6a8e769a235": "2026-12-08",
+  "b0b1200ef80396d3": "2026-12-08",
+  "5b13b4774a5ec2b7": "2026-12-08",
+  "f13c45179548ae84": "2026-12-08",
+  "588f74242007d204": "2026-12-08",
+  "01c8b12a2334d2ae": "2026-12-08",
+  "fe6134dee102227c": "2026-12-08",
+  "9816b6a6c676e76e": "2026-12-08",
+  "fe102734c1c07cd9": "2026-12-08",
+  "109f7367da5a9fe3": "2026-12-08",
+  "6aa30b1e8005f9a7": "2026-12-08",
+  "1033e264a744f80a": "2026-12-08",
+  "7b2b1fdbc75852aa": "2026-12-08",
+  "7adc1c8b186f04df": "2026-12-08",
+  "8242960f19a36e6a": "2026-12-08",
+  "556af66ce415617b": "2026-12-08",
+  "7e1bda94cbef5180": "2026-12-08",
+  "3a7ad5f6098f29c9": "2026-12-08",
+  "166c0cc9e9fdf3ba": "2026-12-08",
+  "01842e3f83ccb3a3": "2026-12-08",
+  "da214ddfdb70a5c7": "2026-12-08",
+  "fafaec8e94e1e9ae": "2026-12-08",
+  "ff94a6e90be42f1e": "2026-12-08",
+  "a5432f3244a09963": "2026-12-08",
+  "47516fc7c191fb6a": "2026-12-08",
+  "64c1d17d3eff4b07": "2026-12-08",
+  "6863b13e1c016240": "2026-12-08",
+  "58f006e51c21ef8c": "2026-12-08",
+  "50df8fa385fedb35": "2026-12-08",
+  "2320674f2815a692": "2026-12-08",
+  "09039b2a62c2acb1": "2026-12-08",
+  "de42d54170ee09de": "2026-12-08",
+  "d181a771692e02b4": "2026-12-08",
+  "a1f84200490c86e1": "2026-12-08",
+  "f5a24ce9899dfc67": "2026-12-08",
+  "ef61a6fca9c1c3ae": "2026-12-08",
+  "05c6e6f32aede50f": "2026-12-08",
+  "bedaaf3834c70ea5": "2026-12-08",
+  "75a0db161cc0036d": "2026-12-08",
+  "7d09e83dcc0bddea": "2026-12-08",
+  "c6c1f85fa30ead0d": "2026-12-08",
+  "551c8dc9e82f42cb": "2026-12-08",
+  "e19b680d832dbdfd": "2026-12-08",
+  "b53341aceeb665ef": "2026-12-08",
+  "36783485327775e4": "2026-12-08",
+  "d84880e8385757d0": "2026-12-08",
+  "6254de90c6f43437": "2026-12-08",
+  "ac933d8476424a4c": "2026-12-08",
+  "766f28fcaa60d6c8": "2026-12-08",
+  "e082ce17a37a9743": "2026-12-08",
+  "aa78337f185ef85d": "2026-12-08",
+  "f4ebaa736adf624d": "2026-12-08",
+  "b0f04555c3d22f8c": "2026-12-08",
+  "15e2a0c05ee39714": "2026-12-08",
+  "95840df692c7a665": "2026-12-08",
+  "2220122a7cdad935": "2026-12-08",
+  "7d0a7b03858d1395": "2026-12-08",
+  "4ddbe47ee40cb11d": "2026-12-08",
+  "ce57b0818f5afa5e": "2026-12-08",
+  "b7432eb2ad1e4443": "2026-12-08",
+  "c48f5f35b798413a": "2026-12-08",
+  "d111d28176c96d06": "2026-12-08",
+  "cf7f8d1d2c423ba9": "2026-12-08",
+  "a2c2252319cd2892": "2026-12-08",
+  "097b5884fa23d9d6": "2026-12-08",
+  "e499b0fc6b270ccf": "2026-12-08",
+  "5d2192c1318f48f6": "2026-12-08",
+  "a7967a20cee4740c": "2026-12-08",
+  "f4977a0fc06d1150": "2026-12-08",
+  "2774a2a3fb1e1617": "2026-12-08",
+  "310ba9954241ebed": "2026-12-08",
+  "f19d3fac68d26fbc": "2026-12-08",
+  "a71597d3555a6f81": "2026-12-08",
+  "95ab650ccbd29324": "2026-12-08",
+  "3cc9c1861a4efc43": "2026-12-08",
+  "b6d10e4ca4d3a060": "2026-12-08",
+  "49376a45ad423a2d": "2026-12-08",
+  "fa91b51b5cafbd23": "2026-12-08",
+  "5cf05d144968aeef": "2026-12-08",
+  "9b3feda8e5b6d6d4": "2026-12-08",
+  "04b4d8091b0a3ab3": "2026-12-08",
+  "9d510803d572f9c9": "2026-12-08"
  },
  "recent": {
   "crypto": {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "headlines": [
     {
-     "title": "\u2018Unfounded rumors\u2019: Binance CEO dismisses imminent quantum risk as bitcoin rebounds",
-     "score": 1
-    },
-    {
-     "title": "3 Reasons the Crypto Pain Isn\u2019t Over Yet as Bitcoin Price Rises",
-     "score": 1
-    },
-    {
-     "title": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends",
+     "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
      "score": -1
     },
     {
-     "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+     "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+     "score": -1
+    },
+    {
+     "title": "Bitcoin's price keeps falling as crypto loses its swagger. Here's how it can find its footing.",
+     "score": -1
+    },
+    {
+     "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+     "score": -1
+    },
+    {
+     "title": "Bitcoin\u2019s quantum upgrade takes shape as banks lag on migration",
      "score": 1
     },
     {
-     "title": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip",
-     "score": 1
-    },
-    {
-     "title": "Bitcoin\u2019s Rebound Remains Fragile as Traders Assess AI Risks",
-     "score": 1
+     "title": "Bitcoin Traders Remain on Edge After Rout",
+     "score": -1
     }
    ]
   },
@@ -8375,60 +8692,60 @@
    ]
   },
   "metal": {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "headlines": [
     {
-     "title": "Silver price today: falls on December 7",
+     "title": "Gold price today, Tuesday, December 8, 2026: Gold prices open lower ahead of Fed meeting later today",
      "score": -1
     },
     {
-     "title": "Shafaq News..Gold prices fall in Baghdad, Erbil markets",
-     "score": -1
-    },
-    {
-     "title": "Silver Price Today: Silver Falls 2.55% on December 07, 2026",
-     "score": -1
-    },
-    {
-     "title": "Silver Price Plunges Over 60% This Year: Massive Losses Locked In For Silver Investors",
-     "score": -1
-    },
-    {
-     "title": "Gold and Silver Price Forecast: Rebound Faces a Fed Hike and CPI Test",
+     "title": "Silver price today: rises on December 8",
      "score": 1
     },
     {
-     "title": "Silver Price Forecast: XAG/USD extends pullback from three-week top; slides to mid-$45.00s",
-     "score": -1
+     "title": "Gold Prices Rise for 3rd Day; Silver Steady Ahead of US Fed",
+     "score": 1
+    },
+    {
+     "title": "Gold Price Forecast: XAU/USD stalls below $3,800 within a near-term bullish structure",
+     "score": 1
+    },
+    {
+     "title": "Silver Price Forecast: Rally Stalls Ahead of Fed Decision",
+     "score": 1
+    },
+    {
+     "title": "Silver Price Forecast: XAG/USD jumps to near $45.85 in countdown to Fed\u2019s policy",
+     "score": 1
     }
    ]
   },
   "energy": {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "headlines": [
     {
-     "title": "Oil Prices Rebound as Fresh Attacks Renew Middle East Supply Concerns",
+     "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
      "score": 1
     },
     {
-     "title": "Oil rises 1% as tanker attacks add to supply concerns",
+     "title": "Oil Prices Stabilize After Three Days of Losses as Global Supply Concerns Outweigh Middle East Shipping Risks",
+     "score": -1
+    },
+    {
+     "title": "Oil Prices Little Changed After Three-day Slide",
+     "score": -1
+    },
+    {
+     "title": "Heating oil prices dip in New York, but costs still much higher than 2025",
      "score": 1
     },
     {
-     "title": "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets",
-     "score": 1
+     "title": "Oil Prices Fall for Fourth Consecutive Session as Supply Surplus Concerns Outweigh Strait of Hormuz Shipping Risks",
+     "score": -1
     },
     {
-     "title": "Oil Prices Rise 1.8% as Middle East Supply Concerns and Tanker Attacks Remain in Focus",
-     "score": 1
-    },
-    {
-     "title": "Oil futures: Crude higher after fresh wave of tanker strikes",
-     "score": 1
-    },
-    {
-     "title": "Oil up amid Russia oil export concerns, Middle East tensions",
-     "score": 1
+     "title": "Physics-informed AI predicts simulated Omani crude oil pipeline energy losses",
+     "score": -1
     }
    ]
   }
@@ -8436,12 +8753,12 @@
  "verdicts": {
   "direction": {
    "status": "COLLECTING",
-   "calls": 5,
+   "calls": 6,
    "need": 100,
    "hits": 3,
-   "hit_rate_pct": 60.0,
-   "z": 0.45,
-   "avg_signed_pct": 2.446
+   "hit_rate_pct": 50.0,
+   "z": 0.0,
+   "avg_signed_pct": 1.994
   },
   "warning": {
    "status": "COLLECTING",
@@ -8451,5 +8768,5 @@
    "t": null
   }
  },
- "generated_at": "2026-12-07T11:30:40.624384+00:00"
+ "generated_at": "2026-12-08T13:11:41.892010+00:00"
 }

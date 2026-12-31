@@ -910,6 +910,32 @@
    "EQUAL-WEIGHT HOLD": 8636.9,
    "SPY HOLD": 9808.84,
    "recorded_at": "2026-12-30T09:18:14.063725+00:00"
+  },
+  "2026-12-30": {
+   "crypto:HOLD": 7031.67,
+   "crypto:TREND": 8550.8,
+   "crypto:MOMENTUM": 9774.96,
+   "crypto:VOLTARGET": 9215.84,
+   "crypto:ACCOUNT": 9167.26,
+   "stock:HOLD": 9794.65,
+   "stock:TREND": 9777.34,
+   "stock:MOMENTUM": 10055.47,
+   "stock:VOLTARGET": 9777.83,
+   "stock:ACCOUNT": 9871.02,
+   "metal:HOLD": 8023.82,
+   "metal:TREND": 10055.47,
+   "metal:MOMENTUM": 10055.47,
+   "metal:VOLTARGET": 9033.58,
+   "metal:ACCOUNT": 9714.84,
+   "energy:HOLD": 9655.01,
+   "energy:TREND": 9144.19,
+   "energy:MOMENTUM": 8690.39,
+   "energy:VOLTARGET": 9840.65,
+   "energy:ACCOUNT": 9224.43,
+   "MASTER": 10055.28,
+   "EQUAL-WEIGHT HOLD": 8624.89,
+   "SPY HOLD": 9720.11,
+   "recorded_at": "2026-12-31T09:23:28.457544+00:00"
   }
  }
 }
